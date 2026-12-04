@@ -21,7 +21,7 @@
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{289a8955-6049-489a-b445-e74e5eedccee}</ProjectGuid>
+    <ProjectGuid>{AB3D97D7-9C68-3C93-9D6B-0CA461D204B1}</ProjectGuid>
     <RootNamespace>CppCollector</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
