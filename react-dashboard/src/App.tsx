@@ -121,13 +121,13 @@ export function App() {
             <Activity size={24} color="#38bdf8" />
             TelemetrySentinel
           </h1>
-          <p>Hybrid C++20 Edge Collector • Python Isolation Forest AI • React Live Ops</p>
+          <p>Hybrid C++20 Edge Collector • Python Anomaly Analytics • React Live Ops</p>
         </div>
 
         <div className="status-badges">
           <span className="badge">
             <span className={`dot ${wsConnected ? "online" : "offline"}`} />
-            Python AI Engine: {wsConnected ? "Connected" : "Offline"}
+            Python Analytics Engine: {wsConnected ? "Connected" : "Offline"}
           </span>
           <span className="badge">
             <span className={`dot ${cppOnline ? "online" : "offline"}`} />
@@ -172,7 +172,7 @@ export function App() {
 
         <div className={`card ${latest?.is_anomaly ? "alert-active" : ""}`}>
           <div className="kpi-header">
-            <span>AI HEALTH STATUS</span>
+            <span>ANOMALY DETECTION STATUS</span>
             <ShieldAlert
               size={18}
               color={latest?.is_anomaly ? "#ef4444" : "#10b981"}
